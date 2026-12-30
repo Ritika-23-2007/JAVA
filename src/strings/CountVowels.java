@@ -14,5 +14,6 @@ public class CountVowels {
             }
         }
         System.out.println("Number of vowels in the string: " + vowelCount);
+        scanner.close();
     }
 }
