@@ -8,6 +8,7 @@ public class FunctionCallingItself {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         print(n);
+        sc.close();
     }
 
     public static void print(int n) {
